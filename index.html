@@ -6,15 +6,12 @@
 
 <title>The Wine's House</title>
 <meta name="description" content="The Wine's House: La selección más exclusiva de vinos en San Miguel de Tucumán. Talleres, catas guiadas, envíos express y Club del Vino.">
+<link rel="preload" as="image" href="img/hero-img.webp">
 <link rel="icon" type="image/png" href="img/vino.png">
 <link rel="stylesheet" href="styles.css"/>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
-</head>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 
 <body>
 
@@ -93,7 +90,7 @@
             </p>
         </form>
         <h3>Nuestros Canales</h3>
-        <a href="#whatsapp" class="btn-wsp" arial-label="Contactar por WhatsApp">Contactar por WhatsApp</a>
+        <a href="#whatsapp" class="btn-wsp" aria-label="Contactar por WhatsApp">Contactar por WhatsApp</a>
         <br>
         <a href="#instagram" class="btn-ig">Instagram</a>
         <br>
@@ -129,7 +126,6 @@ document.addEventListener("DOMContentLoaded", function() {
         console.log("Formulario detectado, deteniendo recarga...");
 
         formulario.style.opacity = "0.5";
-        
         mensaje.style.display = 'block';
 
         setTimeout(() => {

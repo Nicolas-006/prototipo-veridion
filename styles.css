@@ -186,7 +186,7 @@ body{
     color: var(--borgonya-profundo);
     font-size: 2.5rem;
     text-transform: uppercase;
-    letter-spacing: 4px;
+    letter-spacing: 0.2em;
     margin-bottom: 40px;
 }
 
@@ -377,6 +377,7 @@ body{
 
     .title-servicios, .title-nosotros {
         font-size: 1.8rem;
+        text-align: center;
     }
 
     .header-container {
@@ -432,6 +433,50 @@ body{
 @media (max-width: 480px) {
     .card {
         flex: 0 1 100%;
+    }
+}
+
+@media (max-width: 360px) {
+
+    .header-container {
+        padding: 15px 10px;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .card {
+        min-width: 100%;
+        padding: 20px;
+    }
+
+    .title-hero {
+        font-size: 1.5rem;
+    }
+
+    .hero p {
+        font-size: 0.9rem;
+        padding: 0 10px;
+    }
+
+    .btn-hero {
+        letter-spacing: 1px;
+        padding: 10px 20px;
+    }
+
+    .title-servicios {
+        text-align: center;
+        letter-spacing: 0.1em;
+        font-size: 2rem;
+    }
+
+    .servicios-card {
+        width: 90%;
     }
 }
 
