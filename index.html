@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The Wine's House</title>
+<meta name="description" content="The Wine's House: La selección más exclusiva de vinos en San Miguel de Tucumán. Talleres, catas guiadas, envíos express y Club del Vino.">
+<link rel="icon" type="image/png" href="img/vino.png">
+<link rel="stylesheet" href="styles.css"/>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Menu -->
+<header class="header-container">
+            <h1>
+                <a href="#hero" class="logo">The Wine's House</a>
+            </h1>
+            <div class="nav-links">
+                <a href="#servicios" class="servicios-btn">Servicios</a>
+                <a href="#nosotros" class="nosotros-btn">Nosotros</a>
+            </div>
+</header>
+
+    <!-- Hero -->
+<section id="hero" class="hero" role="img" aria-label="Interior de una cava elegante con botellas de vino premium">
+    <h2 class="title-hero">Los mejores vinos, en el mejor lugar, tu hogar.</h2>
+    <p>Consigue la bebida que acompañara tu momento en "The Wine's House"</p>
+    <a href="#servicios" class="btn-hero">Experiencias</a>
+</section>
+
+    <!-- Servicios -->
+<section id="servicios" class="seccion-servicios">
+    <h2 class="title-servicios">Nuestros Servicios</h2>
+        
+    <div class="card-container">
+
+         <!-- Servicio 1 -->
+        <div class="card">
+            <h3>Talleres y Catas Guiadas</h3>
+            <p>Aprende a catar como un experto en nuestros eventos presenciales. Descubre nuevas cepas y regiones en encuentros guiados por profesionales, ideales para compartir con amigos o pareja.</p>
+        </div>
+        <!-- Servicio 2 -->
+        <div class="card">
+            <h3>Club del Vino</h3>
+            <p>Suscríbete y recibe cada mes en tu casa una selección exclusiva de etiquetas elegidas por nuestros sommeliers. Incluye fichas de cata, preventas y beneficios solo para miembros del club.</p>
+        </div>
+        <!-- Servicio 3 -->
+        <div class="card">
+            <h3>Asesoría Personalizada</h3>
+            <p>Recibe consejo experto para elegir el regalo ideal o para armar tu propia colección de botellas en casa. Te ayudamos a seleccionar los vinos que mejor se adaptan a tu gusto y presupuesto.</p>
+        </div>
+        <!-- Servicio 4 -->
+        <div class="card">
+            <h3>Venta Mayoristas y Eventos</h3>
+            <p>Precios preferenciales por volumen para bodas, cumpleaños y eventos corporativos. Te asesoramos con las cantidades y la logística para que el brindis sea el protagonista de tu celebración.</p>
+        </div>
+        <!-- Servicio 5 -->
+        <div class="card">
+            <h3>El Regalo Perfecto</h3>
+            <p>Sorprende con cajas personalizadas, sets de accesorios o tarjetas de regalo virtuales. La opción ideal para quedar bien en compromisos sociales o corporativos con un toque de distinción.</p>
+        </div>
+        <!-- Servicio 6 -->
+        <div class="card">
+            <h3>Envío Express y Gratuito</h3>
+            <p>No permitas que la noche se detenga. Te llevamos tus botellas favoritas listas para servir con envios sin cargo en todos tus pedidos hasta las 23:00 h.</p>
+        </div>
+    </div>
+</section>
+
+    <!-- Contacto / Nosotros -->
+    <section id="nosotros" class="nosotros-container">
+
+        <h2 class="title-nosotros">Nosotros</h2>
+        <br>
+        <form class="formulario" id="miFormulario">
+            <h2>Escribenos</h2>
+
+            <input type="text" placeholder="Nombre" required/>
+            <input type="email" placeholder="Email" required/>
+            <textarea placeholder="Tu Consulta" rows="4" required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+            <p id="mensajeExito" style="display: none; color: var(--borgonya-profundo); font-weight: bold; margin-top: 20px;">
+                ¡Tu mensaje se ha enviado con éxito! Nos contactaremos pronto.
+            </p>
+        </form>
+        <h3>Nuestros Canales</h3>
+        <a href="#whatsapp" class="btn-wsp" arial-label="Contactar por WhatsApp">Contactar por WhatsApp</a>
+        <br>
+        <a href="#instagram" class="btn-ig">Instagram</a>
+        <br>
+        <a href="#email" class="btn-email">thewineshouse@gmail.com</a>
+        <br>
+    </section>
+
+        <!-- Seccion Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <p>© 2026 The Wine's House. <br>Todos los derechos reservados.</p>
+                <p>Creado por <strong>Veridion Studio</strong></p>
+            </div>
+
+            <div class="footer-info">
+                <p><strong>Horarios:</strong><br> Lun a Sab: 10:00 - 23:00 <br> Domingo: Cerrado</p>
+                <p><strong>Dirección:</strong><br> Calle 111, Barrio Sur, San Miguel de Tucumán.</p>
+            </div>
+        </div>
+    </footer>
+
+<script>
+
+document.addEventListener("DOMContentLoaded", function() {
+    
+    const formulario = document.getElementById('miFormulario');
+    const mensaje = document.getElementById('mensajeExito');
+
+    formulario.addEventListener('submit', function(evento) {
+        evento.preventDefault(); 
+
+        console.log("Formulario detectado, deteniendo recarga...");
+
+        formulario.style.opacity = "0.5";
+        
+        mensaje.style.display = 'block';
+
+        setTimeout(() => {
+            formulario.reset();
+            formulario.style.opacity = "1";
+        }, 1000);
+    });
+});
+</script>
+</body>
+</html>
